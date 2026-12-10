@@ -29,3 +29,11 @@ if(stars > 3){
 }else{
     console.log('You have 3 or fewer stars.')
 }
+
+class project{
+    static createProject(name){
+        return new project(name)
+    }
+}
+
+console.log(project.createProject('hello'))

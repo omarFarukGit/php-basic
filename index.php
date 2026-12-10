@@ -36,3 +36,12 @@ if($stars > 3){
     echo "You have a lot of stars!\n"; }
     else{
     echo "You have a few stars.\n";}
+
+
+class project{
+    public static function getProjectInfo($project){
+       return "Project Title: ".$project['title']."\nDescription: ".$project['description']."\nSkills: ".implode(", ", $project['skills'])."\n";
+    }
+}
+
+echo project::getProjectInfo("hello");
